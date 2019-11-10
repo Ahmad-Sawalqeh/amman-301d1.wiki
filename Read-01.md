@@ -16,14 +16,15 @@ Flexible grids are built using relative length units, most commonly percentages 
 
 ## Media Queries
 
-The '@media' CSS at-rule can be used to apply part of a style sheet based on the result of one or more media queries. With it, you specify a media query and a block of CSS to apply to the document if and only if the media query matches the device on which the content is being used.
+The `@media` CSS at-rule can be used to apply part of a style sheet based on the result of one or more media queries. With it, you specify a media query and a block of CSS to apply to the document if and only if the media query matches the device on which the content is being used.
+
 > HTML file
 
-'<link href="styles.css" rel="stylesheet" media="all and (max-width: 1024px)">'
+`<link href="styles.css" rel="stylesheet" media="all and (max-width: 1024px)">`
 
 > CSS
 
-'''
+```
 /* @media Rule */
 @media all and (max-width: 1024px) {...}
 
@@ -31,17 +32,17 @@ The '@media' CSS at-rule can be used to apply part of a style sheet based on the
 
 /* @import Rule */
 @import url(styles.css) all and (max-width: 1024px) {...}
-'''
+```
 
 ## Flexible Media
 
 T make media scalable is by using the max-width property with a value of 100%. Doing so ensures that as the viewport gets smaller any media will scale down according to its containers width.
 for example:
-'''
+```
 img, video, canvas {
   max-width: 100%;
 }
-'''
+```
 
 # What is "Float"?
 
