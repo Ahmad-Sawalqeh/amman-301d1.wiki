@@ -6,4 +6,13 @@
 1. A text editor: VS Code.
 1. GitHub account: [Ahmad Sawalqeh ](https://github.com/Ahmad-Sawalqeh).
 1. Ubuntu terminal.
-1. 
+
+
+## Group Project Ideas:
+
+1.
+1.
+1.
+
+## Tasks:
+
